@@ -187,7 +187,7 @@
           "infectiousAgent": {
             "description": "Infectious agent(s) / pathogen(s) which are the focus of the work (like SARS-CoV-2).",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "anyOf": [
               {
                 "description": "collection of vocabulary terms defined in ontologies",
@@ -501,7 +501,7 @@
                     "encodingFormat": {
                       "description": "file type (ex: XLSX)",
                       "abstract": "The file format/encoding of the download.",
-                      "alternateName": "File Format",
+                      "alternateName": "Format",
                       "anyOf": [
                         {
                           "type": "array",
@@ -538,7 +538,7 @@
                     "contentSize": {
                       "description": "File size in (mega/kilo)bytes.",
                       "abstract": "The size of the data or file.",
-                      "alternateName": "File Size",
+                      "alternateName": "Size",
                       "type": "string"
                     },
                     "dateModified": {
@@ -568,7 +568,7 @@
                   "encodingFormat": {
                     "description": "file type (ex: XLSX)",
                     "abstract": "The file format/encoding of the download.",
-                    "alternateName": "File Format",
+                    "alternateName": "Format",
                     "anyOf": [
                       {
                         "type": "array",
@@ -605,7 +605,7 @@
                   "contentSize": {
                     "description": "File size in (mega/kilo)bytes.",
                     "abstract": "The size of the data or file.",
-                    "alternateName": "File Size",
+                    "alternateName": "Size",
                     "type": "string"
                   },
                   "dateModified": {
@@ -2781,7 +2781,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource.",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Screening: The subjects or samples were screened in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -2989,7 +2989,7 @@
           "infectiousAgent": {
             "description": "Infectious agent(s) / pathogen(s) which are the focus of the work (like SARS-CoV-2).",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "anyOf": [
               {
                 "description": "collection of vocabulary terms defined in ontologies",
@@ -4983,7 +4983,7 @@
               "encodingFormat": {
                 "description": "File type of the software input our output",
                 "abstract": "The file format/encoding of the download.",
-                "alternateName": "File Format",
+                "alternateName": "Format",
                 "anyOf": [
                   {
                     "type": "array",
@@ -5211,7 +5211,7 @@
           "infectiousAgent": {
             "description": "Infectious agent(s) / pathogen(s) which are the focus of the work (like SARS-CoV-2).",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "anyOf": [
               {
                 "description": "collection of vocabulary terms defined in ontologies",
@@ -5525,7 +5525,7 @@
                     "encodingFormat": {
                       "description": "file type (ex: XLSX)",
                       "abstract": "The file format/encoding of the download.",
-                      "alternateName": "File Format",
+                      "alternateName": "Format",
                       "anyOf": [
                         {
                           "type": "array",
@@ -5562,7 +5562,7 @@
                     "contentSize": {
                       "description": "File size in (mega/kilo)bytes.",
                       "abstract": "The size of the data or file.",
-                      "alternateName": "File Size",
+                      "alternateName": "Size",
                       "type": "string"
                     },
                     "dateModified": {
@@ -5592,7 +5592,7 @@
                   "encodingFormat": {
                     "description": "file type (ex: XLSX)",
                     "abstract": "The file format/encoding of the download.",
-                    "alternateName": "File Format",
+                    "alternateName": "Format",
                     "anyOf": [
                       {
                         "type": "array",
@@ -5629,7 +5629,7 @@
                   "contentSize": {
                     "description": "File size in (mega/kilo)bytes.",
                     "abstract": "The size of the data or file.",
-                    "alternateName": "File Size",
+                    "alternateName": "Size",
                     "type": "string"
                   },
                   "dateModified": {
@@ -7447,7 +7447,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource.",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Screening: The subjects or samples were screened in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -7955,6 +7955,22 @@
             ],
             "owl:cardinality": "many"
           },
+          "alternateIdentifier": {
+            "description": "alternate identifier(s) for the sample",
+            "abstract": "Additional IDs for the resource.",
+            "alternateName": "Alternate Identifier(s)",
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
           "sameAs": {
             "description": "URL of additional sources for the work.",
             "abstract": "Links to the resource in other places.",
@@ -8167,7 +8183,7 @@
           "infectiousAgent": {
             "description": "Infectious agent(s) / pathogen(s) which are the focus of the work (like SARS-CoV-2).",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "anyOf": [
               {
                 "description": "collection of vocabulary terms defined in ontologies",
@@ -9028,7 +9044,7 @@
                     "encodingFormat": {
                       "description": "file type (ex: XLSX)",
                       "abstract": "The file format/encoding of the download.",
-                      "alternateName": "File Format",
+                      "alternateName": "Format",
                       "anyOf": [
                         {
                           "type": "array",
@@ -9065,7 +9081,7 @@
                     "contentSize": {
                       "description": "File size in (mega/kilo)bytes.",
                       "abstract": "The size of the data or file.",
-                      "alternateName": "File Size",
+                      "alternateName": "Size",
                       "type": "string"
                     },
                     "dateModified": {
@@ -9095,7 +9111,7 @@
                   "encodingFormat": {
                     "description": "file type (ex: XLSX)",
                     "abstract": "The file format/encoding of the download.",
-                    "alternateName": "File Format",
+                    "alternateName": "Format",
                     "anyOf": [
                       {
                         "type": "array",
@@ -9132,7 +9148,7 @@
                     "contentSize": {
                       "description": "File size in (mega/kilo)bytes.",
                       "abstract": "The size of the data or file.",
-                      "alternateName": "File Size",
+                      "alternateName": "Size",
                       "type": "string"
                     },
                   "dateModified": {
@@ -9609,7 +9625,7 @@
           "dateProcessed": {
             "description": "The date the sample was processed or used in a method.",
             "abstract": "Date the sample was processed.",
-            "alternateName": "Date the sample was collected",
+            "alternateName": "Date the sample was processed",
             "format": "date",
             "type": "string",
             "owl:cardinality": "one"
@@ -9979,7 +9995,7 @@
         },
         "required": ["name", "url", "identifier", "includedInDataCatalog", "author", "date"],
         "recommended": ["description", "sameAs", "conditionsOfAccess", "usageInfo", "license", "cellType", "infectiousAgent", "species", "healthCondition", "funding", "creditText", "anatomicalStructure", "sex", "developmentalStage", "sampleAvailability", "sampleProcess", "sampleType", "collectionMethod", "instrument", "collector", "contributor", "citation", "dateModified", "dateCollected", "dateProcessed", "interactionStatistic", "keywords", "sdPublisher", "sourceOrganization", "spatialCoverage", "topicCategory", "creativeWorkStatus"],
-        "optional": ["associatedPhenotype", "associatedGenotype", "citedBy", "isRelatedTo", "isSimilarTo", "isBasisFor", "isBasedOn", "hasPart","isPartOf", "anatomicalSystem", "sampleQuantity", "sampleState", "sampleStorageTemperature", "distribution", "measurementTechnique", "variableMeasured", "environmentalSystem", "aggregateRating", "experimentalPurpose", "maintainer", "dateCreated", "datePublished", "temporalCoverage", "additionalProperty", "additionalType"],
+        "optional": ["associatedPhenotype", "associatedGenotype", "citedBy", "isRelatedTo", "isSimilarTo", "isBasisFor", "isBasedOn", "hasPart","isPartOf", "anatomicalSystem", "sampleQuantity", "sampleState", "sampleStorageTemperature", "distribution", "measurementTechnique", "variableMeasured", "environmentalSystem", "aggregateRating", "experimentalPurpose", "maintainer", "dateCreated", "datePublished", "temporalCoverage", "additionalProperty", "additionalType", "alternateIdentifier"],
         "definitions": {
           "citationobject": {
             "description": "A citation object for a resource that cites the sample (i.e., is derived from the sample), is related to the sample, or on which the sample is based (i.e., the sample is derived from it).",
@@ -10826,7 +10842,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource.",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Screening: The subjects or samples were screened in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -12010,7 +12026,7 @@
               "infectiousAgent": {
                 "description": "Infectious agent(s) / pathogen(s) which are the focus of the work (like SARS-CoV-2).",
                 "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-                "alternateName": "Pathogen species",
+                "alternateName": "Pathogen Species",
                 "anyOf": [
                   {
                     "description": "collection of vocabulary terms defined in ontologies",
@@ -12871,7 +12887,7 @@
                         "encodingFormat": {
                           "description": "file type (ex: XLSX)",
                           "abstract": "The file format/encoding of the download.",
-                          "alternateName": "File Format",
+                          "alternateName": "Format",
                           "anyOf": [
                             {
                               "type": "array",
@@ -12908,7 +12924,7 @@
                         "contentSize": {
                           "description": "File size in (mega/kilo)bytes.",
                           "abstract": "The size of the data or file.",
-                          "alternateName": "File Size",
+                          "alternateName": "Size",
                           "type": "string"
                         },
                         "dateModified": {
@@ -12938,7 +12954,7 @@
                       "encodingFormat": {
                         "description": "file type (ex: XLSX)",
                         "abstract": "The file format/encoding of the download.",
-                        "alternateName": "File Format",
+                        "alternateName": "Format",
                         "anyOf": [
                           {
                             "type": "array",
@@ -12975,7 +12991,7 @@
                       "contentSize": {
                         "description": "File size in (mega/kilo)bytes.",
                         "abstract": "The size of the data or file.",
-                        "alternateName": "File Size",
+                        "alternateName": "Size",
                         "type": "string"
                       },
                       "dateModified": {
@@ -13825,7 +13841,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource.",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Screening: The subjects or samples were screened in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -14321,7 +14337,7 @@
           "infectiousAgent": {
             "description": "Infectious agent(s) / pathogen(s) which are the focus of the data collection (like SARS-CoV-2).",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "anyOf": [
               {
                 "description": "collection of vocabulary terms defined in ontologies",
@@ -15132,8 +15148,8 @@
           }
         },
         "required": ["about", "date", "dateModified", "description", "includedInDataCatalog", "name", "url", "collectionSize"],
-        "recommended": ["funding", "author", "citation", "conditionsOfAccess", "creator", "dateCreated", "datePublished", "exampleOfWork", "healthCondition", "infectiousAgent", "interactionStatistic", "isBasedOn", "license", "measurementTechnique", "sameAs", "spatialCoverage", "species", "temporalCoverage", "topicCategory", "usageInfo", "sample", "creditText", "variableMeasured"],
-        "optional": ["aggregateRating", "citedBy","hasPart", "identifier", "isAccessibleForFree", "isBasisFor", "isPartOf", "isRelatedTo", "isSimilarTo", "keywords", "sdPublisher", "sourceOrganization", "version"],
+        "recommended": ["funding", "author", "citation", "conditionsOfAccess", "dateCreated", "datePublished", "exampleOfWork", "healthCondition", "infectiousAgent", "interactionStatistic", "isBasedOn", "license", "measurementTechnique", "sameAs", "spatialCoverage", "species", "temporalCoverage", "topicCategory", "usageInfo", "sample", "creditText", "variableMeasured"],
+        "optional": ["aggregateRating", "citedBy","hasPart", "identifier", "isAccessibleForFree", "isBasisFor", "isPartOf", "isRelatedTo", "isSimilarTo", "keywords", "sdPublisher", "sourceOrganization", "version", "creator"],
         "definitions": {
           "citationobject": {
             "description": "A citation object for a resource that cites the data collection (i.e., is derived from the data collection), is related to the data collection, or on which the data collection is based (i.e., the data collection is derived from it).",
@@ -15472,7 +15488,7 @@
               "encodingFormat": {
                 "description": "The Formats in which a data record can be downloaded from the source, used EDAM Format ontology",
                 "abstract": "The file format/encoding of the download.",
-                "alternateName": "File Format",
+                "alternateName": "Format",
                 "anyOf": [
                   {
                     "type": "array",
@@ -16104,6 +16120,22 @@
                 "alternateName": "Identifier",
                 "type": "string"
               },
+              "alternateIdentifier": {
+                "description": "alternate identifier(s) for the sample",
+                "abstract": "Additional IDs for the resource.",
+                "alternateName": "Alternate Identifier(s)",
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              },
               "includedInDataCatalog": {
                 "description": "Data or resource catalog where the sample is listed",
                 "abstract": "The repository or catalog where the resource is listed.",
@@ -16575,6 +16607,22 @@
                 "alternateName": "Identifier",
                 "type": "string"
               },
+              "alternateIdentifier": {
+                "description": "alternate identifier(s) for the sample",
+                "abstract": "Additional IDs for the resource.",
+                "alternateName": "Alternate Identifier(s)",
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              },
               "includedInDataCatalog": {
                 "description": "Data or resource catalog where the sample is listed",
                 "abstract": "The repository or catalog where the resource is listed.",
@@ -16769,7 +16817,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource.",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Screening: The subjects or samples were screened in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -17263,7 +17311,7 @@
           "infectiousAgent": {
             "description": "An infectious agent associated with the inference",
             "abstract": "Infectious agent(s) or pathogen(s) which are the focus of the resource.",
-            "alternateName": "Pathogen species",
+            "alternateName": "Pathogen Species",
             "owl:cardinality": "many",
             "anyOf": [
               {
